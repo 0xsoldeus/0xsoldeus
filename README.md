@@ -29,7 +29,6 @@ I am building toward a security-engineering profile that can move across **netwo
 ![Bash](https://img.shields.io/badge/Bash-000000?style=flat-square&logo=gnubash&logoColor=00b050)
 ![C](https://img.shields.io/badge/C-000000?style=flat-square&logo=c&logoColor=00b050)
 ![C++](https://img.shields.io/badge/C%2B%2B-000000?style=flat-square&logo=cplusplus&logoColor=00b050)
-![AWS](https://img.shields.io/badge/AWS-000000?style=flat-square&logo=amazonwebservices&logoColor=ff9900)
 ![Terraform](https://img.shields.io/badge/Terraform-000000?style=flat-square&logo=terraform&logoColor=00b050)
 ![Docker](https://img.shields.io/badge/Docker-000000?style=flat-square&logo=docker&logoColor=00b050)
 ![Git](https://img.shields.io/badge/Git-000000?style=flat-square&logo=git&logoColor=ff2b2b)
