@@ -8,9 +8,9 @@
 
 **I build systems. I break systems. I detect what happened. I harden the failure.**
 
-[![Cloud](https://img.shields.io/badge/CLOUD-555555?style=for-the-badge)](#cloud-engineering)
-[![Cloud](https://img.shields.io/badge/CLOUD-555555?style=for-the-badge)]
+[![Security Engineering](https://img.shields.io/badge/SECURITY%20ENGINEERING-00b050?style=for-the-badge)](#mission)
 [![Build Attack Detect Harden](https://img.shields.io/badge/BUILD%20%E2%86%92%20ATTACK%20%E2%86%92%20DETECT%20%E2%86%92%20HARDEN-ff2b2b?style=for-the-badge)](#the-loop)
+[![Cloud](https://img.shields.io/badge/CLOUD-555555?style=for-the-badge)](#cloud-engineering)
 [![Linux](https://img.shields.io/badge/LINUX-RHEL-000000?style=for-the-badge&logo=linux&logoColor=00b050)](#linux--systems)
 [![OffSec](https://img.shields.io/badge/OFFSEC-LABS-000000?style=for-the-badge&logo=kalilinux&logoColor=ff2b2b)](#offensive-security)
 [![Defense](https://img.shields.io/badge/DEFENSE-ff2b2b?style=for-the-badge)](#otics-security)
