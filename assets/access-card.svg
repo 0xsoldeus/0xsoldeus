@@ -1,5 +1,5 @@
 
-<svg viewBox="0 0 1200 360" xmlns="http://www.w3.org/2000/svg" font-family="'JetBrains Mono','Courier New',monospace">
+<svg viewBox="0 0 900 360" xmlns="http://www.w3.org/2000/svg" font-family="'JetBrains Mono','Courier New',monospace">
   <defs>
     <linearGradient id="edge" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#00ff66"/>
@@ -27,16 +27,16 @@
       <feGaussianBlur stdDeviation="2.6" result="blur"/>
       <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
-    <clipPath id="clip"><rect x="2" y="2" width="1196" height="356" rx="20"/></clipPath>
+    <clipPath id="clip"><rect x="2" y="2" width="896" height="356" rx="20"/></clipPath>
     <clipPath id="radarClip"><circle cx="160" cy="188" r="112"/></clipPath>
   </defs>
 
-  <rect x="1" y="1" width="1198" height="358" rx="20" fill="#020504" stroke="url(#edge)" stroke-width="2"/>
-  <rect x="8" y="8" width="1184" height="344" rx="15" fill="none" stroke="#0b2014" stroke-width="1"/>
+  <rect x="1" y="1" width="898" height="358" rx="20" fill="#020504" stroke="url(#edge)" stroke-width="2"/>
+  <rect x="8" y="8" width="884" height="344" rx="15" fill="none" stroke="#0b2014" stroke-width="1"/>
 
   <g clip-path="url(#clip)">
-    <rect x="3" y="3" width="1194" height="28" fill="#050806"/>
-    <line x1="3" y1="31" x2="1197" y2="31" stroke="#0f3a22"/>
+    <rect x="3" y="3" width="894" height="28" fill="#050806"/>
+    <line x1="3" y1="31" x2="897" y2="31" stroke="#0f3a22"/>
 
     <circle cx="22" cy="17" r="5" fill="#00ff66" filter="url(#glow)">
       <animate attributeName="opacity" values="1;.2;1" dur="1.3s" repeatCount="indefinite"/>
@@ -46,7 +46,7 @@
     <text x="216" y="21" font-size="11" fill="#4fd07f" letter-spacing="2">LAB / LOCAL / CLOUD</text>
     <text x="454" y="21" font-size="11" fill="#244f35">│</text>
     <text x="474" y="21" font-size="11" fill="#00b050" letter-spacing="2">BUILD→ATTACK→DETECT→HARDEN</text>
-    <text x="1168" y="21" text-anchor="end" font-size="10" fill="#ff5a5a" letter-spacing="1.5">AUTHORIZED ONLY</text>
+    <text x="880" y="21" text-anchor="end" font-size="10" fill="#ff5a5a" letter-spacing="1.5">AUTHORIZED ONLY</text>
 
     <g opacity=".32" fill="#0f7a3a" font-size="12">
       <text x="330" y="65">ptrace</text><text x="510" y="85">mmap</text><text x="990" y="64">execve</text>
@@ -106,28 +106,14 @@
     <circle cx="334" cy="224" r="4" fill="#00ff66" filter="url(#glow)"><animate attributeName="opacity" values="1;.25;1" dur="1.4s" repeatCount="indefinite"/></circle>
     <text x="348" y="228" font-size="11" fill="#7fff9e" letter-spacing="1.7">LAB STATUS  /  CONTROLLED  /  ROOT ACCESS</text>
 
-    <g>
-      <text x="760" y="66" font-size="11" fill="#4fd07f" letter-spacing="2">OPERATOR PROFILE</text>
-      <line x1="760" y1="76" x2="1160" y2="76" stroke="#0f3a22"/>
-      <text x="760" y="101" font-size="12" fill="#c8dfd0">PRIMARY   PYTHON / LINUX / NETWORKS</text>
-      <text x="760" y="124" font-size="12" fill="#c8dfd0">CLOUD     AWS / TERRAFORM / CI-CD</text>
-      <text x="760" y="147" font-size="12" fill="#c8dfd0">OFFSEC    WEB / AD / PRIVESC</text>
-      <text x="760" y="170" font-size="12" fill="#c8dfd0">OT/ICS    MODBUS / SCADA / PLC</text>
-      <text x="760" y="193" font-size="12" fill="#c8dfd0">MODE      LAB-FIRST / EVIDENCE-DRIVEN</text>
-    </g>
 
-    <g>
-      <text x="320" y="268" font-size="11" fill="#4f9367" letter-spacing="2">CURRENT SPINE</text>
-      <text x="320" y="294" font-size="15" fill="#ddf8e4" letter-spacing="2">CCNA  →  RHCSA  →  AWS SAA  →  PEN-200 / OSCP+</text>
-      <text x="320" y="318" font-size="10" fill="#4f9367">SUPPORT:  NSE 1/2/3 · PYTHON · BASH · C/C++ · TERRAFORM · OT/ICS</text>
-    </g>
 
     <g clip-path="url(#clip)">
-      <rect x="0" y="344" width="1200" height="16" fill="#020504"/>
-      <text x="1190" y="355" font-size="11" fill="#2e6241">0x41414141   0xdeadbeef   PCAP   KERNEL   IAM   MODBUS   SIGMA   TERRAFORM   SEGMENTATION   RE-TEST   </text>
+      <rect x="0" y="344" width="900" height="16" fill="#020504"/>
+      <text x="20" y="355" font-size="11" fill="#2e6241">0x41414141   0xdeadbeef   PCAP   KERNEL   IAM   MODBUS   SIGMA   TERRAFORM   SEGMENTATION   RE-TEST   </text>
     </g>
 
-    <rect x="0" y="-50" width="1200" height="7" fill="#00ff66" opacity=".08">
+    <rect x="0" y="-50" width="900" height="7" fill="#00ff66" opacity=".08">
       <animate attributeName="y" values="-50;390" dur="5.5s" repeatCount="indefinite"/>
     </rect>
   </g>
