@@ -8,12 +8,12 @@
 
 **I build systems. I break systems. I detect what happened. I harden the failure.**
 
-[![Focus](https://img.shields.io/badge/FOCUS-SECURITY%20ENGINEERING-000000?style=for-the-badge&labelColor=000000&color=00b050)](#mission)
-[![Loop](https://img.shields.io/badge/LOOP-BUILD%20%E2%86%92%20ATTACK%20%E2%86%92%20DETECT%20%E2%86%92%20HARDEN-000000?style=for-the-badge&labelColor=000000&color=ff2b2b)](#the-loop)
-[![Cloud](https://img.shields.io/badge/CLOUD-AWS-000000?style=for-the-badge&logo=amazonwebservices&logoColor=ff9900)](#cloud-engineering)
+[![Cloud](https://img.shields.io/badge/CLOUD-555555?style=for-the-badge)](#cloud-engineering)
+[![Cloud](https://img.shields.io/badge/CLOUD-555555?style=for-the-badge)]
+[![Build Attack Detect Harden](https://img.shields.io/badge/BUILD%20%E2%86%92%20ATTACK%20%E2%86%92%20DETECT%20%E2%86%92%20HARDEN-ff2b2b?style=for-the-badge)](#the-loop)
 [![Linux](https://img.shields.io/badge/LINUX-RHEL-000000?style=for-the-badge&logo=linux&logoColor=00b050)](#linux--systems)
 [![OffSec](https://img.shields.io/badge/OFFSEC-LABS-000000?style=for-the-badge&logo=kalilinux&logoColor=ff2b2b)](#offensive-security)
-[![OT%2FICS](https://img.shields.io/badge/OT%2FICS-DEFENSE-000000?style=for-the-badge&color=ff2b2b)](#otics-security)
+[![Defense](https://img.shields.io/badge/DEFENSE-ff2b2b?style=for-the-badge)](#otics-security)
 
 </div>
 
