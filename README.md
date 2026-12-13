@@ -1,21 +1,59 @@
-# Swarnava Mazumder · 0xsoldeus
+<h1 align="center">Swarnava Mazumder</h1>
 
-I'm a Computer Science and Engineering undergraduate at KIIT in Bhubaneswar. I work on systems security and privacy. A question I keep coming back to is **what can a passing test still miss?**
+<p align="center">
+  Computer Science &amp; Engineering at KIIT &nbsp;·&nbsp; Bhubaneswar, India
+</p>
+<p align="center">
+  <strong>Systems security</strong> &nbsp; / &nbsp; <strong>Privacy</strong> &nbsp; / &nbsp; <strong>Applied cryptography</strong>
+</p>
 
-## Systems security
+<br>
 
-[**Memory Corruption Lab**](https://github.com/0xsoldeus/memory-corruption-lab)  
-I paired small C programs that fail with corrected versions so you can compare their sanitizer reports. The [heap walkthrough](https://github.com/0xsoldeus/memory-corruption-lab/blob/main/docs/heap-and-sanitizers.md) covers use-after-free, out-of-bounds access and signed integer overflow. GitHub Actions runs the tests and saves the diagnostics.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-[**Enterprise Linux Security Lab**](https://github.com/0xsoldeus/enterprise_linux_security_lab)  
-I used snapshots of RHEL 9 virtual machines to practice recovering from storage and service failures. In one exercise, I traced an Apache 403 error to SELinux file labels and restored the correct labels while keeping enforcement enabled.
+#### [Memory Corruption Lab](https://github.com/0xsoldeus/memory-corruption-lab)
 
-## Privacy research
+Small C programs paired with their fixes. Compare sanitizer reports for stack, heap and use-after-free errors.
 
-[**Do Genomic Privacy Audits Agree?**](https://github.com/0xsoldeus/genomic-privacy-audit-glm-privacy-vectors)  
-When two privacy tests flag the same number of DNA sequences, do they flag the *same sequences*? I explored that question in a single-model pilot with 100 synthetic sequences. I wrote up [how I measured disagreement](https://github.com/0xsoldeus/genomic-privacy-audit-glm-privacy-vectors/blob/main/docs/02-mathematics.md) and which results still need an independent rerun.
+`C` `Python` `GitHub Actions`
 
-## Cryptography
+</td>
+<td width="50%" valign="top">
 
-[**PQC for Learners**](https://github.com/0xsoldeus/pqc-for-learners)  
-I put together Python notebooks for learning post-quantum cryptography, from the maths behind lattices to establishing a shared secret with ML-KEM and checking digital signatures with ML-DSA and SLH-DSA.
+#### [Genomic Privacy Audit](https://github.com/0xsoldeus/genomic-privacy-audit-glm-privacy-vectors)
+
+Do privacy tests flag the same DNA sequences? A pilot study with one language model and 100 synthetic sequences.
+
+`Model privacy` `Statistics`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### [Enterprise Linux Lab](https://github.com/0xsoldeus/enterprise_linux_security_lab)
+
+Hands-on notes on restoring Linux services, recovering storage and tracing Apache access errors to SELinux labels.
+
+`RHEL 9` `SELinux` `systemd`
+
+</td>
+<td width="50%" valign="top">
+
+#### [PQC for Learners](https://github.com/0xsoldeus/pqc-for-learners)
+
+Interactive notebooks on how post-quantum algorithms establish shared secrets and verify digital signatures.
+
+`Jupyter` `ML-KEM` `ML-DSA`
+
+</td>
+</tr>
+</table>
+
+<p align="center">
+  <a href="https://github.com/0xsoldeus/memory-corruption-lab/blob/main/docs/heap-and-sanitizers.md">Heap sanitizer walkthrough</a>
+  &nbsp; · &nbsp;
+  <a href="https://github.com/0xsoldeus/genomic-privacy-audit-glm-privacy-vectors/blob/main/docs/02-mathematics.md">Privacy audit calculations</a>
+</p>
