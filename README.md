@@ -1,44 +1,21 @@
-<div align="center">
+# Swarnava Mazumder · 0xsoldeus
 
-<img src="assets/access-card.svg" alt="SOLDEUS — Security Engineering Lab" width="900" />
+I'm a Computer Science and Engineering undergraduate at KIIT in Bhubaneswar. I work on systems security and privacy. A question I keep coming back to is **what can a passing test still miss?**
 
-# SOLDEUS
+## Systems security
 
-### Security Engineering · Offensive Security · Cloud · Linux · OT/ICS
+[**Memory Corruption Lab**](https://github.com/0xsoldeus/memory-corruption-lab)  
+I paired small C programs that fail with corrected versions so you can compare their sanitizer reports. The [heap walkthrough](https://github.com/0xsoldeus/memory-corruption-lab/blob/main/docs/heap-and-sanitizers.md) covers use-after-free, out-of-bounds access and signed integer overflow. GitHub Actions runs the tests and saves the diagnostics.
 
-**I build systems. I break systems. I detect what happened. I harden the failure.**
+[**Enterprise Linux Security Lab**](https://github.com/0xsoldeus/enterprise_linux_security_lab)  
+I used snapshots of RHEL 9 virtual machines to practice recovering from storage and service failures. In one exercise, I traced an Apache 403 error to SELinux file labels and restored the correct labels while keeping enforcement enabled.
 
-[![Security Engineering](https://img.shields.io/badge/SECURITY%20ENGINEERING-00b050?style=for-the-badge)](#mission)
-[![Build Attack Detect Harden](https://img.shields.io/badge/BUILD%20%E2%86%92%20ATTACK%20%E2%86%92%20DETECT%20%E2%86%92%20HARDEN-ff2b2b?style=for-the-badge)](#the-loop)
-[![Cloud](https://img.shields.io/badge/CLOUD-555555?style=for-the-badge)](#cloud-engineering)
-[![Linux](https://img.shields.io/badge/LINUX-RHEL-000000?style=for-the-badge&logo=linux&logoColor=00b050)](#linux--systems)
-[![OffSec](https://img.shields.io/badge/OFFSEC-LABS-000000?style=for-the-badge&logo=kalilinux&logoColor=ff2b2b)](#offensive-security)
-[![Defense](https://img.shields.io/badge/DEFENSE-ff2b2b?style=for-the-badge)](#otics-security)
+## Privacy research
 
-</div>
+[**Do Genomic Privacy Audits Agree?**](https://github.com/0xsoldeus/genomic-privacy-audit-glm-privacy-vectors)  
+When two privacy tests flag the same number of DNA sequences, do they flag the *same sequences*? I explored that question in a single-model pilot with 100 synthetic sequences. I wrote up [how I measured disagreement](https://github.com/0xsoldeus/genomic-privacy-audit-glm-privacy-vectors/blob/main/docs/02-mathematics.md) and which results still need an independent rerun.
 
----
-## `~/mission`
+## Cryptography
 
-I am building toward a security-engineering profile that can move across **networks, Linux systems, cloud infrastructure, offensive testing, defensive telemetry, and industrial control environments**
-
-## `~/lab-stack`
-
-![Linux](https://img.shields.io/badge/Linux-000000?style=flat-square&logo=linux&logoColor=00b050)
-![Python](https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=00b050)
-![Bash](https://img.shields.io/badge/Bash-000000?style=flat-square&logo=gnubash&logoColor=00b050)
-![C](https://img.shields.io/badge/C-000000?style=flat-square&logo=c&logoColor=00b050)
-![C++](https://img.shields.io/badge/C%2B%2B-000000?style=flat-square&logo=cplusplus&logoColor=00b050)
-![Terraform](https://img.shields.io/badge/Terraform-000000?style=flat-square&logo=terraform&logoColor=00b050)
-![Docker](https://img.shields.io/badge/Docker-000000?style=flat-square&logo=docker&logoColor=00b050)
-![Git](https://img.shields.io/badge/Git-000000?style=flat-square&logo=git&logoColor=ff2b2b)
-![Wireshark](https://img.shields.io/badge/Wireshark-000000?style=flat-square&logo=wireshark&logoColor=00b050)
-![Grafana](https://img.shields.io/badge/Grafana-000000?style=flat-square&logo=grafana&logoColor=ff2b2b)
-
----
-
-## `~/contact`
-
-**GitHub:** [github.com/0xsoldeus](https://github.com/0xsoldeus)
-
-Open an issue around a concrete lab artifact, result, detection, or engineering question.
+[**PQC for Learners**](https://github.com/0xsoldeus/pqc-for-learners)  
+I put together Python notebooks for learning post-quantum cryptography, from the maths behind lattices to establishing a shared secret with ML-KEM and checking digital signatures with ML-DSA and SLH-DSA.
